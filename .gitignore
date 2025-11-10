@@ -1,0 +1,10 @@
+# Compiled object files
+*.o
+
+# Compiled binaries
+compositor
+
+# Backup or temporary files
+*~
+*.swp
+*.bak
